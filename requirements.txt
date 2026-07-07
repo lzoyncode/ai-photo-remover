@@ -1,0 +1,12 @@
+# Toplu AI Remove - bagimliliklar
+pillow
+numpy
+opencv-python
+torch
+simple-lama-inpainting
+tkinterdnd2
+
+# --- ISTEGE BAGLI: NVIDIA GPU hizlandirma (RTX 3050 Ti vb.) ---
+# Normal kurulum CPU'da calisir. GPU ile 5-10 kat hiz icin, kurulum
+# bittikten sonra su komutu calistirin (venv aktifken):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu121 --force-reinstall

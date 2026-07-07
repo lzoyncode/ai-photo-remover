@@ -1,0 +1,35 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# AI model cache (downloaded on first run)
+*.pt
+*.pth
+lama/
+.cache/
+
+# Output & user data
+removed_output/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+*.tif
+*.tiff
+!screenshots/*.png
+!screenshots/*.jpg
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
