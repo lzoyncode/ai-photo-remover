@@ -1,4 +1,4 @@
-# Toplu AI Remove — nArt
+# Toplu AI Remove — 
 
 AI-powered batch object removal tool for photos, built around the **LaMa** inpainting model. Think of it as a "Picsart Remove" clone — but instead of processing one photo at a time, you mark the regions to remove on many photos first, then process **all of them with a single click**.
 
